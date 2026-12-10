@@ -63,7 +63,7 @@ export const portfolio = {
     { name: 'CNCF Automation', organization: 'CNCF ecosystem', role: 'Contributor', url: 'https://www.cncf.io/' },
     { name: 'Meshery', organization: 'Meshery', role: 'Contributor', url: 'https://meshery.io/' },
   ],
-  hackathons: ['11:11 Hackathon — Yuvaasoft', 'SRCAS 24-hour Hackathon', 'Hackspora', 'Smart India Hackathon', 'INNO HACK', 'AI in Healthcare', 'AURELION', 'PyExpo'],
+  hackathons: ['TechCircuit Hackathon — 9th National Finalist', '11:11 Hackathon — Yuvaasoft', 'SRCAS 24-hour Hackathon', 'Hackspora', 'Smart India Hackathon', 'INNO HACK', 'AI in Healthcare', 'AURELION', 'PyExpo'],
   projects: [
     {
       id: 'verya',
