@@ -162,6 +162,7 @@ export const portfolio = {
     { label: 'Tools', items: ['Git', 'GitHub', 'REST APIs', 'JWT'] },
   ],
   achievements: [
+    '9th National Finalist — TechCircuit Hackathon.',
     '2nd Prize — 11:11 Hackathon (Yuvaasoft), 3-member team.',
     'Participated in 5+ contest-based hiring hackathons.',
     '15-day Data Science internship at Sangam Soft Solutions — patient dropout prediction.',
