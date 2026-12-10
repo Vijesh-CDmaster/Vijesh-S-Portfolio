@@ -74,9 +74,6 @@ function ProjectCard({ project, onOpen }: { project: Project; onOpen: (project: 
           <span className="rounded-full border border-foreground/15 bg-background/60 px-3 py-1.5 font-mono text-[10px] uppercase tracking-[0.12em] text-muted-foreground backdrop-blur-sm">
             {project.category}
           </span>
-          <span className="font-mono text-[10px] uppercase tracking-[0.14em] text-muted-foreground">
-            {project.status === 'Private Repository' ? 'private' : 'open source'}
-          </span>
         </div>
 
         <div className="relative mt-auto">
@@ -109,11 +106,6 @@ function ProjectCard({ project, onOpen }: { project: Project; onOpen: (project: 
               >
                 View GitHub
               </a>
-            )}
-            {project.status === 'Private Repository' && !project.github && (
-              <span className="inline-flex items-center gap-2 font-mono text-[10px] uppercase tracking-[0.14em] text-muted-foreground">
-                Private repository
-              </span>
             )}
           </div>
         </div>

@@ -33,7 +33,7 @@ export default function ProjectCaseStudy({ project, onClose }: Props) {
     { index: '04', title: 'Technology', items: project.tags },
     { index: '05', title: 'Implementation', body: project.contribution },
     { index: '06', title: 'Result', body: [project.result, project.resultNote].filter(Boolean).join('. ') },
-    { index: '07', title: 'Links', body: project.github ? undefined : 'Private repository — access on request.' },
+    { index: '07', title: 'Links', body: undefined },
   ].filter((block) => block.body || (block.items && block.items.length > 0));
 
   return (
@@ -96,7 +96,7 @@ export default function ProjectCaseStudy({ project, onClose }: Props) {
             animate={{ opacity: 1 }}
             transition={{ delay: 0.3 }}
           >
-            {project.category} · {project.status}
+            {project.category}
           </motion.p>
 
           <div className="mt-14 space-y-12">
